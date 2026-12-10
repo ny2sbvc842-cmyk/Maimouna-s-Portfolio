@@ -1,2 +1,2 @@
 # Maimouna-s-Portfolio
-Portfolio bilingue d'une étudiante en genie logiciel , projets, parcours, compétences.
+Portfolio montrant les aptitutes, projets et parcours d'une etudiante en genie logiciel
